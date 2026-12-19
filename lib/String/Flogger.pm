@@ -3,7 +3,7 @@ use warnings;
 package String::Flogger;
 # ABSTRACT: string munging for loggers
 
-use Params::Util qw(_ARRAYLIKE _CODELIKE);
+use Params::SomeUtil qw(_ARRAYLIKE _CODELIKE);
 use Scalar::Util qw(blessed);
 use Sub::Exporter::Util ();
 use Sub::Exporter -setup => [ flog => Sub::Exporter::Util::curry_method ];
